@@ -1,0 +1,11 @@
+PGHOST=localhost
+PGPORT=5432
+PGDATABASE=carewell_db
+PGUSER=postgres
+PGPASSWORD=replace-with-your-local-password
+PHARMACY_DB_SCHEMA=public
+APP_ENV=development
+PHARMACY_OTP_MODE=local
+RAZORPAY_KEY_ID=
+RAZORPAY_KEY_SECRET=
+RAZORPAY_WEBHOOK_SECRET=

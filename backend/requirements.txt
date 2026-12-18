@@ -1,0 +1,9 @@
+fastapi
+httpx<0.28
+openpyxl
+psycopg[binary]
+python-dotenv
+reportlab
+uvicorn[standard]
+langchain-core
+pytest

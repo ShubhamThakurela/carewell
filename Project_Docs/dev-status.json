@@ -1,0 +1,1190 @@
+{
+  "generated_at": "2026-12-12T18:42:46+05:30",
+  "source": "Project_Docs/PENDING_TASKS.md",
+  "summary": {
+    "total_tasks": 65,
+    "completed_tasks": 22,
+    "open_tasks": 43,
+    "completion_pct": 34,
+    "roadmap_open": 27,
+    "p0_open": 3,
+    "p1_open": 8,
+    "p2_open": 8,
+    "p3_open": 5,
+    "compliance_open": 3,
+    "data_model_open": 16,
+    "baseline_done": 22
+  },
+  "tracks": [
+    {
+      "priority": "P0",
+      "label": "P0 · Order Request Blockers",
+      "category": "roadmap",
+      "total": 3,
+      "done": 0,
+      "open": 3,
+      "pct": 0
+    },
+    {
+      "priority": "P1",
+      "label": "P1 · Review-to-Payment",
+      "category": "roadmap",
+      "total": 8,
+      "done": 0,
+      "open": 8,
+      "pct": 0
+    },
+    {
+      "priority": "P2",
+      "label": "P2 · UI & Quality Fixes",
+      "category": "roadmap",
+      "total": 8,
+      "done": 0,
+      "open": 8,
+      "pct": 0
+    },
+    {
+      "priority": "P3",
+      "label": "P3 · Assistant & Retention",
+      "category": "roadmap",
+      "total": 5,
+      "done": 0,
+      "open": 5,
+      "pct": 0
+    },
+    {
+      "priority": "Compliance",
+      "label": "Compliance & Security",
+      "category": "roadmap",
+      "total": 3,
+      "done": 0,
+      "open": 3,
+      "pct": 0
+    },
+    {
+      "priority": "Baseline",
+      "label": "Verified Baseline",
+      "category": "baseline",
+      "total": 22,
+      "done": 22,
+      "open": 0,
+      "pct": 100
+    },
+    {
+      "priority": "Data Model",
+      "label": "Future Data-Model Backlog",
+      "category": "backlog",
+      "total": 16,
+      "done": 0,
+      "open": 16,
+      "pct": 0
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-1",
+      "done": false,
+      "status": "open",
+      "priority": "P0",
+      "category": "roadmap",
+      "track": "P0 · Order Request Blockers",
+      "section": "Next work - ordered by customer impact",
+      "subsection": "P0 - Make a customer order request possible",
+      "line": 47,
+      "title": "Provide verified product data",
+      "detail": "Get an approved regulatory status (OTC, Rx, or Unknown) for each product. The OTC endpoint currently returns no products. Do not infer OTC from a blank prescription field. Verify prices, stock, batch number, manufacturing date, and expiry date before presenting them as Carewell data.",
+      "raw": "**Provide verified product data.** Get an approved regulatory status (OTC, Rx, or Unknown) for each product. The OTC endpoint currently returns no products. Do not infer OTC from a blank prescription field. Verify prices, stock, batch number, manufacturing date, and expiry date before presenting them as Carewell data."
+    },
+    {
+      "id": "task-2",
+      "done": false,
+      "status": "open",
+      "priority": "P0",
+      "category": "roadmap",
+      "track": "P0 · Order Request Blockers",
+      "section": "Next work - ordered by customer impact",
+      "subsection": "P0 - Make a customer order request possible",
+      "line": 52,
+      "title": "Configure fulfillment",
+      "detail": "Get owner-approved delivery coverage, pickup hours/slot policy, and handoff rules. Configure and verify at least one serviceable test pincode and future pickup slot in the development environment. The earlier test pincode `110001` was unavailable. The later test temporarily activated `100001` and created a future slot, then disabled and deleted them during cleanup; the database currently has no active test coverage or future slot.",
+      "raw": "**Configure fulfillment.** Get owner-approved delivery coverage, pickup hours/slot policy, and handoff rules. Configure and verify at least one serviceable test pincode and future pickup slot in the development environment. The earlier test pincode `110001` was unavailable. The later test temporarily activated `100001` and created a future slot, then disabled and deleted them during cleanup; the database currently has no active test coverage or future slot."
+    },
+    {
+      "id": "task-3",
+      "done": false,
+      "status": "open",
+      "priority": "P0",
+      "category": "roadmap",
+      "track": "P0 · Order Request Blockers",
+      "section": "Next work - ordered by customer impact",
+      "subsection": "P0 - Make a customer order request possible",
+      "line": 59,
+      "title": "Repeat the customer order-request test after data/configuration is ready",
+      "detail": "Sign in, find a verified product, add it to the cart, select a valid delivery address or pickup slot, and confirm the request appears in order history. The 2026-12-12 dummy-data run did create and retrieve an order, but approved product data and fulfillment configuration were not available; repeat this acceptance test after P0 data/configuration is approved.",
+      "raw": "**Repeat the customer order-request test after data/configuration is ready.** Sign in, find a verified product, add it to the cart, select a valid delivery address or pickup slot, and confirm the request appears in order history. The 2026-12-12 dummy-data run did create and retrieve an order, but approved product data and fulfillment configuration were not available; repeat this acceptance test after P0 data/configuration is approved."
+    },
+    {
+      "id": "task-4",
+      "done": false,
+      "status": "open",
+      "priority": "P1",
+      "category": "roadmap",
+      "track": "P1 · Review-to-Payment",
+      "section": "Next work - ordered by customer impact",
+      "subsection": "P1 - Complete the review-to-payment journey",
+      "line": 68,
+      "title": "Provide authorized staff access",
+      "detail": "Add a secure, owner-approved way to assign pharmacist, staff, and admin roles. Customers must not be able to grant themselves staff roles.",
+      "raw": "**Provide authorized staff access.** Add a secure, owner-approved way to assign pharmacist, staff, and admin roles. Customers must not be able to grant themselves staff roles."
+    },
+    {
+      "id": "task-5",
+      "done": false,
+      "status": "open",
+      "priority": "P1",
+      "category": "roadmap",
+      "track": "P1 · Review-to-Payment",
+      "section": "Next work - ordered by customer impact",
+      "subsection": "P1 - Complete the review-to-payment journey",
+      "line": 71,
+      "title": "Complete staff order operations",
+      "detail": "Build the protected review workflow: inspect requests, review prescriptions when required, confirm item availability and final prices, update order status, and release payment only after approval. The 2026-12-12 local test verified pharmacist review and pricing only. Complete packing, pickup handoff/collection, delivery assignment and handover, and customer-visible order tracking through final states (`Collected`/`Delivered`); these lifecycle operations are not currently implemented end to end.",
+      "raw": "**Complete staff order operations.** Build the protected review workflow: inspect requests, review prescriptions when required, confirm item availability and final prices, update order status, and release payment only after approval. The 2026-12-12 local test verified pharmacist review and pricing only. Complete packing, pickup handoff/collection, delivery assignment and handover, and customer-visible order tracking through final states (`Collected`/`Delivered`); these lifecycle operations are not currently implemented end to end."
+    },
+    {
+      "id": "task-6",
+      "done": false,
+      "status": "open",
+      "priority": "P1",
+      "category": "roadmap",
+      "track": "P1 · Review-to-Payment",
+      "section": "Next work - ordered by customer impact",
+      "subsection": "P1 - Complete the review-to-payment journey",
+      "line": 79,
+      "title": "Configure and test payment in a provider sandbox",
+      "detail": "Supply Razorpay server credentials and webhook configuration through secret settings, then verify payment/refund status updates. Payment links are gated on pharmacist- confirmed price and availability. The mocked payment/refund workflow passed, but the local API returned configuration errors and no real sandbox payment was made.",
+      "raw": "**Configure and test payment in a provider sandbox.** Supply Razorpay server credentials and webhook configuration through secret settings, then verify payment/refund status updates. Payment links are gated on pharmacist- confirmed price and availability. The mocked payment/refund workflow passed, but the local API returned configuration errors and no real sandbox payment was made."
+    },
+    {
+      "id": "task-7",
+      "done": false,
+      "status": "open",
+      "priority": "P1",
+      "category": "roadmap",
+      "track": "P1 · Review-to-Payment",
+      "section": "Next work - ordered by customer impact",
+      "subsection": "P1 - Complete the review-to-payment journey",
+      "line": 85,
+      "title": "Add production SMS OTP and customer notifications",
+      "detail": "Integrate approved SMS (and, if selected by the owner, WhatsApp) providers. Test OTP delivery, expiry, rate limits, invalid-code handling, and order/pickup/delivery notifications. Local OTP mode is development-only and must not expose a debug code in production.",
+      "raw": "**Add production SMS OTP and customer notifications.** Integrate approved SMS (and, if selected by the owner, WhatsApp) providers. Test OTP delivery, expiry, rate limits, invalid-code handling, and order/pickup/delivery notifications. Local OTP mode is development-only and must not expose a debug code in production."
+    },
+    {
+      "id": "task-8",
+      "done": false,
+      "status": "open",
+      "priority": "P1",
+      "category": "roadmap",
+      "track": "P1 · Review-to-Payment",
+      "section": "Next work - ordered by customer impact",
+      "subsection": "P1 - Complete the review-to-payment journey",
+      "line": 90,
+      "title": "Add prescription support",
+      "detail": "Provide optional encrypted prescription upload and pharmacist review. At checkout, require an approved prescription only for Rx items; do not block other eligible cart items. Keep unknown-status products in pharmacist review until classified. The guide's prescription upload is optional for general medicines.",
+      "raw": "**Add prescription support.** Provide optional encrypted prescription upload and pharmacist review. At checkout, require an approved prescription only for Rx items; do not block other eligible cart items. Keep unknown-status products in pharmacist review until classified. The guide's prescription upload is optional for general medicines."
+    },
+    {
+      "id": "task-9",
+      "done": false,
+      "status": "open",
+      "priority": "P1",
+      "category": "roadmap",
+      "track": "P1 · Review-to-Payment",
+      "section": "Next work - ordered by customer impact",
+      "subsection": "P1 - Complete the review-to-payment journey",
+      "line": 95,
+      "title": "Add under-18 identity verification",
+      "detail": "Implement secure identity-proof upload and review before payment where required; encrypt the proof and limit access to authorized pharmacist/admin roles.",
+      "raw": "**Add under-18 identity verification.** Implement secure identity-proof upload and review before payment where required; encrypt the proof and limit access to authorized pharmacist/admin roles."
+    },
+    {
+      "id": "task-10",
+      "done": false,
+      "status": "open",
+      "priority": "P1",
+      "category": "roadmap",
+      "track": "P1 · Review-to-Payment",
+      "section": "Next work - ordered by customer impact",
+      "subsection": "P1 - Complete the review-to-payment journey",
+      "line": 98,
+      "title": "Complete checkout, invoice, and fulfillment acceptance rules",
+      "detail": "Verify delivery pincode checks and handover OTP; pickup slot selection with no order cap, staff rescheduling, pickup code/QR, and a 30-minute reminder. Ensure the invoice shows product, composition, MRP, MFG, expiry, batch, quantity, and customer details. Keep pro-forma documents clearly distinguished from tax invoices until legally/operationally approved.",
+      "raw": "**Complete checkout, invoice, and fulfillment acceptance rules.** Verify delivery pincode checks and handover OTP; pickup slot selection with no order cap, staff rescheduling, pickup code/QR, and a 30-minute reminder. Ensure the invoice shows product, composition, MRP, MFG, expiry, batch, quantity, and customer details. Keep pro-forma documents clearly distinguished from tax invoices until legally/operationally approved."
+    },
+    {
+      "id": "task-11",
+      "done": false,
+      "status": "open",
+      "priority": "P1",
+      "category": "roadmap",
+      "track": "P1 · Review-to-Payment",
+      "section": "Next work - ordered by customer impact",
+      "subsection": "P1 - Complete the review-to-payment journey",
+      "line": 104,
+      "title": "Run an end-to-end request-to-payment test",
+      "detail": "using approved test data, serviceability, a test staff account, and the payment sandbox. Verify the customer can see request, review, payment, and final status updates. Do not use a real payment during testing.",
+      "raw": "**Run an end-to-end request-to-payment test** using approved test data, serviceability, a test staff account, and the payment sandbox. Verify the customer can see request, review, payment, and final status updates. Do not use a real payment during testing."
+    },
+    {
+      "id": "task-12",
+      "done": false,
+      "status": "open",
+      "priority": "P2",
+      "category": "roadmap",
+      "track": "P2 · UI & Quality Fixes",
+      "section": "Next work - ordered by customer impact",
+      "subsection": "P2 - Fix observed customer-facing and quality issues",
+      "line": 111,
+      "title": "Fix the signed-in account label",
+      "detail": "When a customer is signed in but has no name, the header still says \"Sign in\". Show an accurate account label and verify compact mobile and desktop layouts.",
+      "raw": "**Fix the signed-in account label.** When a customer is signed in but has no name, the header still says \"Sign in\". Show an accurate account label and verify compact mobile and desktop layouts."
+    },
+    {
+      "id": "task-13",
+      "done": false,
+      "status": "open",
+      "priority": "P2",
+      "category": "roadmap",
+      "track": "P2 · UI & Quality Fixes",
+      "section": "Next work - ordered by customer impact",
+      "subsection": "P2 - Fix observed customer-facing and quality issues",
+      "line": 114,
+      "title": "Fix basket control accessibility",
+      "detail": "Expose increase/decrease quantity controls as accessible buttons with clear labels, keyboard support, and screen-reader semantics.",
+      "raw": "**Fix basket control accessibility.** Expose increase/decrease quantity controls as accessible buttons with clear labels, keyboard support, and screen-reader semantics."
+    },
+    {
+      "id": "task-14",
+      "done": false,
+      "status": "open",
+      "priority": "P2",
+      "category": "roadmap",
+      "track": "P2 · UI & Quality Fixes",
+      "section": "Next work - ordered by customer impact",
+      "subsection": "P2 - Fix observed customer-facing and quality issues",
+      "line": 117,
+      "title": "Verify the design-guide visual and accessibility requirements",
+      "detail": "Check mobile-first layouts, readable body text (at least 16px), large tap targets, clear contrast, dark mode and large-text mode, and the home/search/checkout requirements against the guide. Verify voice search separately; do not imply it works until tested.",
+      "raw": "**Verify the design-guide visual and accessibility requirements.** Check mobile-first layouts, readable body text (at least 16px), large tap targets, clear contrast, dark mode and large-text mode, and the home/search/checkout requirements against the guide. Verify voice search separately; do not imply it works until tested."
+    },
+    {
+      "id": "task-15",
+      "done": false,
+      "status": "open",
+      "priority": "P2",
+      "category": "roadmap",
+      "track": "P2 · UI & Quality Fixes",
+      "section": "Next work - ordered by customer impact",
+      "subsection": "P2 - Fix observed customer-facing and quality issues",
+      "line": 122,
+      "title": "Investigate product image failures",
+      "detail": "The browser reported `ERR_BLOCKED_BY_ORB` and `ERR_CERT_AUTHORITY_INVALID` for images hosted on `www.netmeds.com`. Verify the cause and the existing illustration fallback in supported environments. If the host is unsuitable, use approved image assets or hosting. Never bypass TLS/certificate validation.",
+      "raw": "**Investigate product image failures.** The browser reported `ERR_BLOCKED_BY_ORB` and `ERR_CERT_AUTHORITY_INVALID` for images hosted on `www.netmeds.com`. Verify the cause and the existing illustration fallback in supported environments. If the host is unsuitable, use approved image assets or hosting. Never bypass TLS/certificate validation."
+    },
+    {
+      "id": "task-16",
+      "done": false,
+      "status": "open",
+      "priority": "P2",
+      "category": "roadmap",
+      "track": "P2 · UI & Quality Fixes",
+      "section": "Next work - ordered by customer impact",
+      "subsection": "P2 - Fix observed customer-facing and quality issues",
+      "line": 127,
+      "title": "Run platform-specific UI checks",
+      "detail": "Test the important mobile screens and customer flows on Android and iOS, not only in a narrow web viewport. Record viewport/device, steps, and failures.",
+      "raw": "**Run platform-specific UI checks.** Test the important mobile screens and customer flows on Android and iOS, not only in a narrow web viewport. Record viewport/device, steps, and failures."
+    },
+    {
+      "id": "task-17",
+      "done": false,
+      "status": "open",
+      "priority": "P2",
+      "category": "roadmap",
+      "track": "P2 · UI & Quality Fixes",
+      "section": "Next work - ordered by customer impact",
+      "subsection": "P2 - Fix observed customer-facing and quality issues",
+      "line": 130,
+      "title": "Add focused automated coverage",
+      "detail": "for new API, importer, mobile, and end-to-end behavior, including the blockers above.",
+      "raw": "**Add focused automated coverage** for new API, importer, mobile, and end-to-end behavior, including the blockers above."
+    },
+    {
+      "id": "task-18",
+      "done": false,
+      "status": "open",
+      "priority": "P2",
+      "category": "roadmap",
+      "track": "P2 · UI & Quality Fixes",
+      "section": "Next work - ordered by customer impact",
+      "subsection": "P2 - Fix observed customer-facing and quality issues",
+      "line": 132,
+      "title": "Complete catalog acceptance with the owner",
+      "detail": "Review search quality, ordering behavior, and Phase 1 acceptance; record approval.",
+      "raw": "**Complete catalog acceptance with the owner.** Review search quality, ordering behavior, and Phase 1 acceptance; record approval."
+    },
+    {
+      "id": "task-19",
+      "done": false,
+      "status": "open",
+      "priority": "P2",
+      "category": "roadmap",
+      "track": "P2 · UI & Quality Fixes",
+      "section": "Next work - ordered by customer impact",
+      "subsection": "P2 - Fix observed customer-facing and quality issues",
+      "line": 134,
+      "title": "Add Brand/Generic filters",
+      "detail": "only after an approved, verified classification source is supplied. The supplied source files do not contain verified Brand/Generic classifications and must remain unchanged.",
+      "raw": "**Add Brand/Generic filters** only after an approved, verified classification source is supplied. The supplied source files do not contain verified Brand/Generic classifications and must remain unchanged."
+    },
+    {
+      "id": "task-20",
+      "done": false,
+      "status": "open",
+      "priority": "P3",
+      "category": "roadmap",
+      "track": "P3 · Assistant & Retention",
+      "section": "Next work - ordered by customer impact",
+      "subsection": "P3 - Complete assistant and customer-retention features",
+      "line": 140,
+      "title": "Replace the placeholder chat response with a server-side assistant that can search the...",
+      "detail": "Replace the placeholder chat response with a server-side assistant that can search the catalog, add items to the cart, answer order questions, route to checkout, and hand off to a pharmacist. The current chat API returns a placeholder response.",
+      "raw": "Replace the placeholder chat response with a server-side assistant that can search the catalog, add items to the cart, answer order questions, route to checkout, and hand off to a pharmacist. The current chat API returns a placeholder response."
+    },
+    {
+      "id": "task-21",
+      "done": false,
+      "status": "open",
+      "priority": "P3",
+      "category": "roadmap",
+      "track": "P3 · Assistant & Retention",
+      "section": "Next work - ordered by customer impact",
+      "subsection": "P3 - Complete assistant and customer-retention features",
+      "line": 144,
+      "title": "Add emergency red-flag handling (for example, chest pain, breathing difficulty, or heav...",
+      "detail": "Add emergency red-flag handling (for example, chest pain, breathing difficulty, or heavy bleeding) and enforce a no-diagnosis/no-prescribing policy. Preserve the medical-advice disclaimer and route lab-report queries safely without interpreting or diagnosing from reports.",
+      "raw": "Add emergency red-flag handling (for example, chest pain, breathing difficulty, or heavy bleeding) and enforce a no-diagnosis/no-prescribing policy. Preserve the medical-advice disclaimer and route lab-report queries safely without interpreting or diagnosing from reports."
+    },
+    {
+      "id": "task-22",
+      "done": false,
+      "status": "open",
+      "priority": "P3",
+      "category": "roadmap",
+      "track": "P3 · Assistant & Retention",
+      "section": "Next work - ordered by customer impact",
+      "subsection": "P3 - Complete assistant and customer-retention features",
+      "line": 148,
+      "title": "Add English and Hindi text support, followed by voice input/output and voice search",
+      "detail": "Add English and Hindi text support, followed by voice input/output and voice search.",
+      "raw": "Add English and Hindi text support, followed by voice input/output and voice search."
+    },
+    {
+      "id": "task-23",
+      "done": false,
+      "status": "open",
+      "priority": "P3",
+      "category": "roadmap",
+      "track": "P3 · Assistant & Retention",
+      "section": "Next work - ordered by customer impact",
+      "subsection": "P3 - Complete assistant and customer-retention features",
+      "line": 150,
+      "title": "Add family profiles, refill reminders, order notifications, and persistent chat history",
+      "detail": "Add family profiles, refill reminders, order notifications, and persistent chat history.",
+      "raw": "Add family profiles, refill reminders, order notifications, and persistent chat history."
+    },
+    {
+      "id": "task-24",
+      "done": false,
+      "status": "open",
+      "priority": "P3",
+      "category": "roadmap",
+      "track": "P3 · Assistant & Retention",
+      "section": "Next work - ordered by customer impact",
+      "subsection": "P3 - Complete assistant and customer-retention features",
+      "line": 152,
+      "title": "Keep AI credentials server-side and test safety rules and assistant actions",
+      "detail": "Keep AI credentials server-side and test safety rules and assistant actions.",
+      "raw": "Keep AI credentials server-side and test safety rules and assistant actions."
+    },
+    {
+      "id": "task-25",
+      "done": false,
+      "status": "open",
+      "priority": "Compliance",
+      "category": "roadmap",
+      "track": "Compliance & Security",
+      "section": "Next work - ordered by customer impact",
+      "subsection": "Other compliance and security work",
+      "line": 157,
+      "title": "Protect personal, prescription, and identity documents with encryption, role-based acce...",
+      "detail": "Protect personal, prescription, and identity documents with encryption, role-based access, retention rules, and audit history.",
+      "raw": "Protect personal, prescription, and identity documents with encryption, role-based access, retention rules, and audit history."
+    },
+    {
+      "id": "task-26",
+      "done": false,
+      "status": "open",
+      "priority": "Compliance",
+      "category": "roadmap",
+      "track": "Compliance & Security",
+      "section": "Next work - ordered by customer impact",
+      "subsection": "Other compliance and security work",
+      "line": 159,
+      "title": "Confirm pharmacy license details and pharmacist-on-duty messaging with the owner before...",
+      "detail": "Confirm pharmacy license details and pharmacist-on-duty messaging with the owner before displaying the guide's trust line. Do not invent regulatory or staffing claims.",
+      "raw": "Confirm pharmacy license details and pharmacist-on-duty messaging with the owner before displaying the guide's trust line. Do not invent regulatory or staffing claims."
+    },
+    {
+      "id": "task-27",
+      "done": false,
+      "status": "open",
+      "priority": "Compliance",
+      "category": "roadmap",
+      "track": "Compliance & Security",
+      "section": "Next work - ordered by customer impact",
+      "subsection": "Other compliance and security work",
+      "line": 162,
+      "title": "Configure payment, messaging, and encrypted file-storage providers using local/server s...",
+      "detail": "Configure payment, messaging, and encrypted file-storage providers using local/server secret configuration. Never commit credentials.",
+      "raw": "Configure payment, messaging, and encrypted file-storage providers using local/server secret configuration. Never commit credentials."
+    },
+    {
+      "id": "task-28",
+      "done": true,
+      "status": "done",
+      "priority": "Baseline",
+      "category": "baseline",
+      "track": "Verified Baseline",
+      "section": "Completed work - verified baseline",
+      "subsection": "App and catalog",
+      "line": 169,
+      "title": "Expo storefront and backend API are connected for departments, product search, supporte...",
+      "detail": "Expo storefront and backend API are connected for departments, product search, supported filters, and product details.",
+      "raw": "Expo storefront and backend API are connected for departments, product search, supported filters, and product details."
+    },
+    {
+      "id": "task-29",
+      "done": true,
+      "status": "done",
+      "priority": "Baseline",
+      "category": "baseline",
+      "track": "Verified Baseline",
+      "section": "Completed work - verified baseline",
+      "subsection": "App and catalog",
+      "line": 171,
+      "title": "Catalog pagination is bounded (50 by default, maximum 100)",
+      "detail": "Catalog pagination is bounded (50 by default, maximum 100). List results omit long descriptions; details include them.",
+      "raw": "Catalog pagination is bounded (50 by default, maximum 100). List results omit long descriptions; details include them."
+    },
+    {
+      "id": "task-30",
+      "done": true,
+      "status": "done",
+      "priority": "Baseline",
+      "category": "baseline",
+      "track": "Verified Baseline",
+      "section": "Completed work - verified baseline",
+      "subsection": "App and catalog",
+      "line": 173,
+      "title": "Product-form, prescription-status, and disease-category filters work independently and...",
+      "detail": "Product-form, prescription-status, and disease-category filters work independently and together. Missing form variants are identified from the product name.",
+      "raw": "Product-form, prescription-status, and disease-category filters work independently and together. Missing form variants are identified from the product name."
+    },
+    {
+      "id": "task-31",
+      "done": true,
+      "status": "done",
+      "priority": "Baseline",
+      "category": "baseline",
+      "track": "Verified Baseline",
+      "section": "Completed work - verified baseline",
+      "subsection": "App and catalog",
+      "line": 176,
+      "title": "Plain-text search covers medicine names, disease categories, symptom/indication text, a...",
+      "detail": "Plain-text search covers medicine names, disease categories, symptom/indication text, and salt/chemical fields. It does not diagnose or interpret lab reports.",
+      "raw": "Plain-text search covers medicine names, disease categories, symptom/indication text, and salt/chemical fields. It does not diagnose or interpret lab reports."
+    },
+    {
+      "id": "task-32",
+      "done": true,
+      "status": "done",
+      "priority": "Baseline",
+      "category": "baseline",
+      "track": "Verified Baseline",
+      "section": "Completed work - verified baseline",
+      "subsection": "App and catalog",
+      "line": 179,
+      "title": "Supplied image URLs have a local illustration fallback",
+      "detail": "Supplied image URLs have a local illustration fallback. External image host reliability still needs the P2 investigation above.",
+      "raw": "Supplied image URLs have a local illustration fallback. External image host reliability still needs the P2 investigation above."
+    },
+    {
+      "id": "task-33",
+      "done": true,
+      "status": "done",
+      "priority": "Baseline",
+      "category": "baseline",
+      "track": "Verified Baseline",
+      "section": "Completed work - verified baseline",
+      "subsection": "App and catalog",
+      "line": 181,
+      "title": "The existing tracker records web/Android export and review of catalog, home, search, pr...",
+      "detail": "The existing tracker records web/Android export and review of catalog, home, search, product detail, basket, and 375px/1280px layouts. This does not verify native device behavior or an end-to-end purchase.",
+      "raw": "The existing tracker records web/Android export and review of catalog, home, search, product detail, basket, and 375px/1280px layouts. This does not verify native device behavior or an end-to-end purchase."
+    },
+    {
+      "id": "task-34",
+      "done": true,
+      "status": "done",
+      "priority": "Baseline",
+      "category": "baseline",
+      "track": "Verified Baseline",
+      "section": "Completed work - verified baseline",
+      "subsection": "App and catalog",
+      "line": 184,
+      "title": "Android EAS preview APK build profile (`carewell/eas.json`, `carewell/app.json`) and sh...",
+      "detail": "Android EAS preview APK build profile (`carewell/eas.json`, `carewell/app.json`) and shared catalog/product-detail top-bar Account/Basket navigation (`carewell/components/CatalogTopBar.tsx`) are configured as of 2026-12-12. Native device flow verification remains open under P2.",
+      "raw": "Android EAS preview APK build profile (`carewell/eas.json`, `carewell/app.json`) and shared catalog/product-detail top-bar Account/Basket navigation (`carewell/components/CatalogTopBar.tsx`) are configured as of 2026-12-12. Native device flow verification remains open under P2."
+    },
+    {
+      "id": "task-35",
+      "done": true,
+      "status": "done",
+      "priority": "Baseline",
+      "category": "baseline",
+      "track": "Verified Baseline",
+      "section": "Completed work - verified baseline",
+      "subsection": "Accounts, basket, orders, and fulfillment",
+      "line": 191,
+      "title": "Local-development OTP sign-in, customer profile fields, bearer sessions, and server-con...",
+      "detail": "Local-development OTP sign-in, customer profile fields, bearer sessions, and server-controlled roles are implemented. OTP challenges and session tokens are stored as hashes. Local OTP was exercised on 2026-12-12; no SMS was sent, so production OTP delivery remains open.",
+      "raw": "Local-development OTP sign-in, customer profile fields, bearer sessions, and server-controlled roles are implemented. OTP challenges and session tokens are stored as hashes. Local OTP was exercised on 2026-12-12; no SMS was sent, so production OTP delivery remains open."
+    },
+    {
+      "id": "task-36",
+      "done": true,
+      "status": "done",
+      "priority": "Baseline",
+      "category": "baseline",
+      "track": "Verified Baseline",
+      "section": "Completed work - verified baseline",
+      "subsection": "Accounts, basket, orders, and fulfillment",
+      "line": 195,
+      "title": "Authenticated carts persist; guest cart merge is idempotent",
+      "detail": "Authenticated carts persist; guest cart merge is idempotent.",
+      "raw": "Authenticated carts persist; guest cart merge is idempotent."
+    },
+    {
+      "id": "task-37",
+      "done": true,
+      "status": "done",
+      "priority": "Baseline",
+      "category": "baseline",
+      "track": "Verified Baseline",
+      "section": "Completed work - verified baseline",
+      "subsection": "Accounts, basket, orders, and fulfillment",
+      "line": 196,
+      "title": "Non-binding order requests, item/customer snapshots, order history, status history, and...",
+      "detail": "Non-binding order requests, item/customer snapshots, order history, status history, and a staff review queue are implemented. Rx and unknown products are flagged for pharmacist review. A dummy delivery request was created, listed, reviewed, and priced on 2026-12-12; this does not verify approved catalog/fulfillment data or a completed payment/delivery journey.",
+      "raw": "Non-binding order requests, item/customer snapshots, order history, status history, and a staff review queue are implemented. Rx and unknown products are flagged for pharmacist review. A dummy delivery request was created, listed, reviewed, and priced on 2026-12-12; this does not verify approved catalog/fulfillment data or a completed payment/delivery journey."
+    },
+    {
+      "id": "task-38",
+      "done": true,
+      "status": "done",
+      "priority": "Baseline",
+      "category": "baseline",
+      "track": "Verified Baseline",
+      "section": "Completed work - verified baseline",
+      "subsection": "Accounts, basket, orders, and fulfillment",
+      "line": 201,
+      "title": "Delivery address APIs and pincode serviceability checks are implemented",
+      "detail": "Delivery address APIs and pincode serviceability checks are implemented. There is currently no active coverage configured in the tested database.",
+      "raw": "Delivery address APIs and pincode serviceability checks are implemented. There is currently no active coverage configured in the tested database."
+    },
+    {
+      "id": "task-39",
+      "done": true,
+      "status": "done",
+      "priority": "Baseline",
+      "category": "baseline",
+      "track": "Verified Baseline",
+      "section": "Completed work - verified baseline",
+      "subsection": "Accounts, basket, orders, and fulfillment",
+      "line": 203,
+      "title": "Pickup slot APIs and staff-managed slots are implemented",
+      "detail": "Pickup slot APIs and staff-managed slots are implemented. No active future slots were configured in the tested database.",
+      "raw": "Pickup slot APIs and staff-managed slots are implemented. No active future slots were configured in the tested database."
+    },
+    {
+      "id": "task-40",
+      "done": true,
+      "status": "done",
+      "priority": "Baseline",
+      "category": "baseline",
+      "track": "Verified Baseline",
+      "section": "Completed work - verified baseline",
+      "subsection": "Accounts, basket, orders, and fulfillment",
+      "line": 205,
+      "title": "Razorpay payment-link and signed payment/refund handling are implemented",
+      "detail": "Razorpay payment-link and signed payment/refund handling are implemented. Provider configuration and pharmacy-confirmed pricing/availability are still required before payment can be used. Mocked payment/refund webhook tests passed; live Razorpay sandbox behavior remains unverified.",
+      "raw": "Razorpay payment-link and signed payment/refund handling are implemented. Provider configuration and pharmacy-confirmed pricing/availability are still required before payment can be used. Mocked payment/refund webhook tests passed; live Razorpay sandbox behavior remains unverified."
+    },
+    {
+      "id": "task-41",
+      "done": true,
+      "status": "done",
+      "priority": "Baseline",
+      "category": "baseline",
+      "track": "Verified Baseline",
+      "section": "Completed work - verified baseline",
+      "subsection": "Accounts, basket, orders, and fulfillment",
+      "line": 209,
+      "title": "Versioned pro-forma PDF generation is implemented",
+      "detail": "Versioned pro-forma PDF generation is implemented. These documents are not tax invoices; missing/unverified information is identified.",
+      "raw": "Versioned pro-forma PDF generation is implemented. These documents are not tax invoices; missing/unverified information is identified."
+    },
+    {
+      "id": "task-42",
+      "done": true,
+      "status": "done",
+      "priority": "Baseline",
+      "category": "baseline",
+      "track": "Verified Baseline",
+      "section": "Completed work - verified baseline",
+      "subsection": "Accounts, basket, orders, and fulfillment",
+      "line": 211,
+      "title": "Persistent light/dark theme preference is implemented",
+      "detail": "Persistent light/dark theme preference is implemented.",
+      "raw": "Persistent light/dark theme preference is implemented."
+    },
+    {
+      "id": "task-43",
+      "done": true,
+      "status": "done",
+      "priority": "Baseline",
+      "category": "baseline",
+      "track": "Verified Baseline",
+      "section": "Completed work - verified baseline",
+      "subsection": "Accounts, basket, orders, and fulfillment",
+      "line": 212,
+      "title": "Backend tests and the mobile TypeScript check were recorded as passing",
+      "detail": "Backend tests and the mobile TypeScript check were recorded as passing.",
+      "raw": "Backend tests and the mobile TypeScript check were recorded as passing."
+    },
+    {
+      "id": "task-44",
+      "done": true,
+      "status": "done",
+      "priority": "Baseline",
+      "category": "baseline",
+      "track": "Verified Baseline",
+      "section": "Completed work - verified baseline",
+      "subsection": "Accounts, basket, orders, and fulfillment",
+      "line": 213,
+      "title": "Model status is documented in `README.md`",
+      "detail": "Model status is documented in `README.md`.",
+      "raw": "Model status is documented in `README.md`."
+    },
+    {
+      "id": "task-45",
+      "done": true,
+      "status": "done",
+      "priority": "Baseline",
+      "category": "baseline",
+      "track": "Verified Baseline",
+      "section": "Completed work - verified baseline",
+      "subsection": "Database and import",
+      "line": 217,
+      "title": "Backend startup creates the configured database/schema and source-shaped `medicines` table",
+      "detail": "Backend startup creates the configured database/schema and source-shaped `medicines` table. PostgreSQL generates `medicine_id`.",
+      "raw": "Backend startup creates the configured database/schema and source-shaped `medicines` table. PostgreSQL generates `medicine_id`."
+    },
+    {
+      "id": "task-46",
+      "done": true,
+      "status": "done",
+      "priority": "Baseline",
+      "category": "baseline",
+      "track": "Verified Baseline",
+      "section": "Completed work - verified baseline",
+      "subsection": "Database and import",
+      "line": 219,
+      "title": "The original 12 non-ID source columns and values are preserved",
+      "detail": "The original 12 non-ID source columns and values are preserved.",
+      "raw": "The original 12 non-ID source columns and values are preserved."
+    },
+    {
+      "id": "task-47",
+      "done": true,
+      "status": "done",
+      "priority": "Baseline",
+      "category": "baseline",
+      "track": "Verified Baseline",
+      "section": "Completed work - verified baseline",
+      "subsection": "Database and import",
+      "line": 220,
+      "title": "Workbook and CSV import are supported; re-import updates rows by `med_url`",
+      "detail": "Workbook and CSV import are supported; re-import updates rows by `med_url`.",
+      "raw": "Workbook and CSV import are supported; re-import updates rows by `med_url`."
+    },
+    {
+      "id": "task-48",
+      "done": true,
+      "status": "done",
+      "priority": "Baseline",
+      "category": "baseline",
+      "track": "Verified Baseline",
+      "section": "Completed work - verified baseline",
+      "subsection": "Database and import",
+      "line": 222,
+      "title": "The supplied workbook (99 rows) and CSV (7,980 rows) were imported without modifying th...",
+      "detail": "The supplied workbook (99 rows) and CSV (7,980 rows) were imported without modifying the source files; workbook IDs are ignored.",
+      "raw": "The supplied workbook (99 rows) and CSV (7,980 rows) were imported without modifying the source files; workbook IDs are ignored."
+    },
+    {
+      "id": "task-49",
+      "done": true,
+      "status": "done",
+      "priority": "Baseline",
+      "category": "baseline",
+      "track": "Verified Baseline",
+      "section": "Completed work - verified baseline",
+      "subsection": "Database and import",
+      "line": 224,
+      "title": "Core tables exist for users, addresses, carts, orders, payments, refunds, invoices, and...",
+      "detail": "Core tables exist for users, addresses, carts, orders, payments, refunds, invoices, and pickup slots.",
+      "raw": "Core tables exist for users, addresses, carts, orders, payments, refunds, invoices, and pickup slots."
+    },
+    {
+      "id": "task-50",
+      "done": false,
+      "status": "open",
+      "priority": "Data Model",
+      "category": "backlog",
+      "track": "Future Data-Model Backlog",
+      "section": "Future data-model backlog",
+      "subsection": "Catalog and inventory",
+      "line": 235,
+      "title": "`pharmacy_departments` and primary department assignment for medicines",
+      "detail": "`pharmacy_departments` and primary department assignment for medicines.",
+      "raw": "`pharmacy_departments` and primary department assignment for medicines."
+    },
+    {
+      "id": "task-51",
+      "done": false,
+      "status": "open",
+      "priority": "Data Model",
+      "category": "backlog",
+      "track": "Future Data-Model Backlog",
+      "section": "Future data-model backlog",
+      "subsection": "Catalog and inventory",
+      "line": 236,
+      "title": "`compositions` and `medicine_compositions` for normalized salts, chemicals, strengths,...",
+      "detail": "`compositions` and `medicine_compositions` for normalized salts, chemicals, strengths, units, and product relationships.",
+      "raw": "`compositions` and `medicine_compositions` for normalized salts, chemicals, strengths, units, and product relationships."
+    },
+    {
+      "id": "task-52",
+      "done": false,
+      "status": "open",
+      "priority": "Data Model",
+      "category": "backlog",
+      "track": "Future Data-Model Backlog",
+      "section": "Future data-model backlog",
+      "subsection": "Catalog and inventory",
+      "line": 238,
+      "title": "`inventory_batches` for medicine, batch, MFG/expiry dates, MRP, received quantity, and...",
+      "detail": "`inventory_batches` for medicine, batch, MFG/expiry dates, MRP, received quantity, and available quantity.",
+      "raw": "`inventory_batches` for medicine, batch, MFG/expiry dates, MRP, received quantity, and available quantity."
+    },
+    {
+      "id": "task-53",
+      "done": false,
+      "status": "open",
+      "priority": "Data Model",
+      "category": "backlog",
+      "track": "Future Data-Model Backlog",
+      "section": "Future data-model backlog",
+      "subsection": "Catalog and inventory",
+      "line": 240,
+      "title": "`inventory_movements` for receipts, adjustments, reservations, sales, and returns, with...",
+      "detail": "`inventory_movements` for receipts, adjustments, reservations, sales, and returns, with actor and reference records.",
+      "raw": "`inventory_movements` for receipts, adjustments, reservations, sales, and returns, with actor and reference records."
+    },
+    {
+      "id": "task-54",
+      "done": false,
+      "status": "open",
+      "priority": "Data Model",
+      "category": "backlog",
+      "track": "Future Data-Model Backlog",
+      "section": "Future data-model backlog",
+      "subsection": "Catalog and inventory",
+      "line": 242,
+      "title": "`medicine_substitutions` for pharmacist-approved alternatives with clinical equivalence...",
+      "detail": "`medicine_substitutions` for pharmacist-approved alternatives with clinical equivalence, valid stock, and valid price.",
+      "raw": "`medicine_substitutions` for pharmacist-approved alternatives with clinical equivalence, valid stock, and valid price."
+    },
+    {
+      "id": "task-55",
+      "done": false,
+      "status": "open",
+      "priority": "Data Model",
+      "category": "backlog",
+      "track": "Future Data-Model Backlog",
+      "section": "Future data-model backlog",
+      "subsection": "Catalog and inventory",
+      "line": 244,
+      "title": "`inventory_alerts` for low stock, near expiry, and back-in-stock events, or an equivale...",
+      "detail": "`inventory_alerts` for low stock, near expiry, and back-in-stock events, or an equivalent verified mechanism.",
+      "raw": "`inventory_alerts` for low stock, near expiry, and back-in-stock events, or an equivalent verified mechanism."
+    },
+    {
+      "id": "task-56",
+      "done": false,
+      "status": "open",
+      "priority": "Data Model",
+      "category": "backlog",
+      "track": "Future Data-Model Backlog",
+      "section": "Future data-model backlog",
+      "subsection": "Catalog and inventory",
+      "line": 246,
+      "title": "`medicine_import_runs` for source file, import time, row counts, generated-ID mapping,...",
+      "detail": "`medicine_import_runs` for source file, import time, row counts, generated-ID mapping, and validation/errors.",
+      "raw": "`medicine_import_runs` for source file, import time, row counts, generated-ID mapping, and validation/errors."
+    },
+    {
+      "id": "task-57",
+      "done": false,
+      "status": "open",
+      "priority": "Data Model",
+      "category": "backlog",
+      "track": "Future Data-Model Backlog",
+      "section": "Future data-model backlog",
+      "subsection": "Customers, prescriptions, and operations",
+      "line": 251,
+      "title": "`family_profiles`",
+      "detail": "`family_profiles`.",
+      "raw": "`family_profiles`."
+    },
+    {
+      "id": "task-58",
+      "done": false,
+      "status": "open",
+      "priority": "Data Model",
+      "category": "backlog",
+      "track": "Future Data-Model Backlog",
+      "section": "Future data-model backlog",
+      "subsection": "Customers, prescriptions, and operations",
+      "line": 252,
+      "title": "`prescriptions`, secure file metadata, and `prescription_reviews` with reviewer, decisi...",
+      "detail": "`prescriptions`, secure file metadata, and `prescription_reviews` with reviewer, decision, and audit timestamps.",
+      "raw": "`prescriptions`, secure file metadata, and `prescription_reviews` with reviewer, decision, and audit timestamps."
+    },
+    {
+      "id": "task-59",
+      "done": false,
+      "status": "open",
+      "priority": "Data Model",
+      "category": "backlog",
+      "track": "Future Data-Model Backlog",
+      "section": "Future data-model backlog",
+      "subsection": "Customers, prescriptions, and operations",
+      "line": 254,
+      "title": "`identity_proofs` with secure file metadata and review status",
+      "detail": "`identity_proofs` with secure file metadata and review status.",
+      "raw": "`identity_proofs` with secure file metadata and review status."
+    },
+    {
+      "id": "task-60",
+      "done": false,
+      "status": "open",
+      "priority": "Data Model",
+      "category": "backlog",
+      "track": "Future Data-Model Backlog",
+      "section": "Future data-model backlog",
+      "subsection": "Customers, prescriptions, and operations",
+      "line": 255,
+      "title": "Pickup/order handoff records, including pickup code or QR and reminder timing",
+      "detail": "Pickup/order handoff records, including pickup code or QR and reminder timing.",
+      "raw": "Pickup/order handoff records, including pickup code or QR and reminder timing."
+    },
+    {
+      "id": "task-61",
+      "done": false,
+      "status": "open",
+      "priority": "Data Model",
+      "category": "backlog",
+      "track": "Future Data-Model Backlog",
+      "section": "Future data-model backlog",
+      "subsection": "Customers, prescriptions, and operations",
+      "line": 257,
+      "title": "`deliveries` and delivery events, including serviceability and secure handover-OTP status",
+      "detail": "`deliveries` and delivery events, including serviceability and secure handover-OTP status.",
+      "raw": "`deliveries` and delivery events, including serviceability and secure handover-OTP status."
+    },
+    {
+      "id": "task-62",
+      "done": false,
+      "status": "open",
+      "priority": "Data Model",
+      "category": "backlog",
+      "track": "Future Data-Model Backlog",
+      "section": "Future data-model backlog",
+      "subsection": "Customers, prescriptions, and operations",
+      "line": 259,
+      "title": "`chat_sessions`, `chat_messages`, and assistant action/handoff records",
+      "detail": "`chat_sessions`, `chat_messages`, and assistant action/handoff records.",
+      "raw": "`chat_sessions`, `chat_messages`, and assistant action/handoff records."
+    },
+    {
+      "id": "task-63",
+      "done": false,
+      "status": "open",
+      "priority": "Data Model",
+      "category": "backlog",
+      "track": "Future Data-Model Backlog",
+      "section": "Future data-model backlog",
+      "subsection": "Customers, prescriptions, and operations",
+      "line": 260,
+      "title": "`notifications` for order, prescription, pickup, delivery, and refill events, including...",
+      "detail": "`notifications` for order, prescription, pickup, delivery, and refill events, including delivery-channel status.",
+      "raw": "`notifications` for order, prescription, pickup, delivery, and refill events, including delivery-channel status."
+    },
+    {
+      "id": "task-64",
+      "done": false,
+      "status": "open",
+      "priority": "Data Model",
+      "category": "backlog",
+      "track": "Future Data-Model Backlog",
+      "section": "Future data-model backlog",
+      "subsection": "Customers, prescriptions, and operations",
+      "line": 262,
+      "title": "`audit_logs` for sensitive prescription, identity-proof, and staff/admin actions",
+      "detail": "`audit_logs` for sensitive prescription, identity-proof, and staff/admin actions.",
+      "raw": "`audit_logs` for sensitive prescription, identity-proof, and staff/admin actions."
+    },
+    {
+      "id": "task-65",
+      "done": false,
+      "status": "open",
+      "priority": "Data Model",
+      "category": "backlog",
+      "track": "Future Data-Model Backlog",
+      "section": "Future data-model backlog",
+      "subsection": "Customers, prescriptions, and operations",
+      "line": 264,
+      "title": "`pharmacy_settings` for verified store details such as license number and pharmacist st...",
+      "detail": "`pharmacy_settings` for verified store details such as license number and pharmacist status. Do not hard-code store configuration or secrets.",
+      "raw": "`pharmacy_settings` for verified store details such as license number and pharmacist status. Do not hard-code store configuration or secrets."
+    }
+  ],
+  "checks": {
+    "backend_pytest": {
+      "status": "passed",
+      "exit_code": 0,
+      "duration_s": 96.53,
+      "command": "python -m pytest -v -s",
+      "cwd": "backend",
+      "summary": "29 passed, 1 warning, 4 subtests passed in 96.53s (0:01:36)",
+      "output_tail": "tests/test_orders.py::OrderApiTests::test_empty_basket_cannot_create_an_order PASSED\ntests/test_orders.py::OrderApiTests::test_missing_reference_price_keeps_total_unknown_and_requires_review PASSED\ntests/test_orders.py::OrderApiTests::test_order_endpoints_require_authentication PASSED\ntests/test_orders.py::OrderApiTests::test_order_history_is_private_and_staff_status_updates_are_audited PASSED\ntests/test_orders.py::OrderApiTests::test_pickup_slot_has_no_per_slot_order_cap PASSED\ntests/test_orders.py::OrderApiTests::test_razorpay_payment_refund_webhook_and_provisional_pdf PASSED\n============================== warnings summary ===============================\n.venv\\Lib\\site-packages\\anyio\\pytest_plugin.py:14\n  D:\\Pharamacyboto\\backend\\.venv\\Lib\\site-packages\\anyio\\pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.\n  The CallSpec2 alias will be removed in pytest 10.\n  Update imports to use CallSpec instead.\n  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed\n    from _pytest.python import CallSpec2\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n========= 29 passed, 1 warning, 4 subtests passed in 96.53s (0:01:36) =========",
+      "ran_at": "2026-12-12T18:42:36+05:30"
+    },
+    "frontend_tsc": {
+      "status": "passed",
+      "exit_code": 0,
+      "duration_s": 9.69,
+      "command": "C:\\Program Files\\nodejs\\npx.cmd tsc --noEmit",
+      "cwd": "carewell",
+      "summary": "0 TypeScript errors",
+      "output_tail": "",
+      "ran_at": "2026-12-12T18:42:46+05:30"
+    }
+  },
+  "repo_metrics": {
+    "backend_modules": 13,
+    "backend_test_files": 5,
+    "carewell_ts_files": 42
+  },
+  "evidence": {
+    "local_api": {
+      "source": "Project_Docs/LOCAL_API_TEST_RESULTS.md",
+      "tested_date": "2026-12-12",
+      "environment": "local development API at `http://127.0.0.1:8000`, PostgreSQL database `carewell_db`, local OTP mode.",
+      "suite_result": "29 passed, 4 subtests passed, 1 warning in 99.14 seconds.",
+      "live_flows": [
+        {
+          "flow": "Health endpoint",
+          "result": "Passed (`200`)"
+        },
+        {
+          "flow": "Customer OTP request and verify",
+          "result": "Passed; local development OTP returned"
+        },
+        {
+          "flow": "Customer profile read/update",
+          "result": "Passed"
+        },
+        {
+          "flow": "Pharmacist test login and role check",
+          "result": "Passed"
+        },
+        {
+          "flow": "Departments, product list, product detail",
+          "result": "Passed"
+        },
+        {
+          "flow": "Serviceability setup and customer check",
+          "result": "Passed (`100001` was then disabled during cleanup)"
+        },
+        {
+          "flow": "Pickup slot create/list/manage/update/delete",
+          "result": "Passed"
+        },
+        {
+          "flow": "Cart merge repeated with same merge ID",
+          "result": "Passed; idempotent"
+        },
+        {
+          "flow": "Cart item add/read",
+          "result": "Passed"
+        },
+        {
+          "flow": "Address create/list/update/delete",
+          "result": "Passed; order retained its address snapshot after deletion"
+        },
+        {
+          "flow": "Order create/list/detail",
+          "result": "Passed; created `PENDING_REVIEW` delivery order"
+        },
+        {
+          "flow": "Pharmacist review and final pricing",
+          "result": "Passed; order reached `REVIEWED` and `payment_ready=true`"
+        },
+        {
+          "flow": "Provisional invoice PDF",
+          "result": "Passed (`200`, `application/pdf`)"
+        },
+        {
+          "flow": "Payment details read before payment",
+          "result": "Passed; no payment existed"
+        },
+        {
+          "flow": "Payment-link create against local configuration",
+          "result": "Expected `503`; Razorpay key ID/secret are not configured"
+        },
+        {
+          "flow": "Refund without a successful provider payment",
+          "result": "Expected `409`"
+        },
+        {
+          "flow": "Webhook without webhook secret",
+          "result": "Expected `503`"
+        },
+        {
+          "flow": "Customer and pharmacist logout",
+          "result": "Passed (`204`)"
+        },
+        {
+          "flow": "Chat endpoint",
+          "result": "Passed; returns the configured placeholder response"
+        }
+      ],
+      "follow_ups": [
+        {
+          "title": "Live gateway transaction is not tested",
+          "detail": "The current environment has no Razorpay credentials. The payment-link, signed paid-webhook, refund, and signed refund-webhook paths passed with a mocked provider and test secrets. To verify the real integration, configure Razorpay sandbox credentials and a sandbox webhook secret, then run against the sandbox only."
+        },
+        {
+          "title": "Delivery completion is not implemented",
+          "detail": "The API has no `DELIVERED` order status or delivery lifecycle endpoint. The tested order can be submitted, reviewed, priced, and made payment-ready, but it cannot be advanced to delivered through the current API. Add the delivery state/route before treating delivery completion as testable."
+        },
+        {
+          "title": "No failing backend tests remain",
+          "detail": "The only suite warning is the upstream `anyio` deprecation noted above."
+        }
+      ]
+    },
+    "mobile_ui": {
+      "source": "Project_Docs/mobile-ui-errors.md",
+      "meta": {
+        "date": "2026-12-07",
+        "environment": "Expo web app in a 390 x 844 responsive viewport"
+      },
+      "confirmed_issues": [
+        {
+          "title": "Cannot select a fulfillment method",
+          "detail": "The database has zero active serviceable pincodes and zero future pickup slots. Pincode `110001` returned “Delivery is not available for this pincode”; Store pickup showed “No pickup times are currently listed.” Submitting with no pickup slot displays “Select an available pickup time.” No order can be submitted until coverage or slots are configured."
+        },
+        {
+          "title": "No OTC products are returned",
+          "detail": "`GET /api/products?regulatory_status=OTC` returned an empty list. The first 50 catalog items contained 44 Rx and 6 unknown-status products. A customer looking for a general OTC item has no matching product in the catalog."
+        },
+        {
+          "title": "This flow does not complete a purchase/payment",
+          "detail": "Checkout states that it creates a non-binding request, and the pharmacy must review and confirm price and stock. The order could not be submitted because fulfillment is unavailable, so payment was not reachable."
+        },
+        {
+          "title": "Remote product images are blocked in this browser",
+          "detail": "Catalog requests to `www.netmeds.com` failed with `net::ERR_BLOCKED_BY_ORB` in the first run and `net::ERR_CERT_AUTHORITY_INVALID` in the later run (49 and 40 failures reported respectively). Example: `https://www.netmeds.com/images/product-v1/600x600/1073485/108_forte_tablet_15s_586659_0_0.jpg`. Images were unavailable; this may be a third-party host/browser certificate or policy issue rather than a local API failure."
+        },
+        {
+          "title": "Basket quantity controls lack button semantics",
+          "detail": "Increase/decrease controls respond to clicks through their `aria-label`s, but the browser accessibility snapshot exposes them as generic clickable elements rather than buttons."
+        },
+        {
+          "title": "Signed-in header still says “Sign in”",
+          "detail": "when the new account has no name; it also displays the `CUSTOMER` role. The profile button’s accessibility label correctly changes to “Open account profile,” but the visible text is misleading."
+        }
+      ],
+      "flows_checked": [
+        "Home screen and mobile navigation menu render.",
+        "No horizontal document overflow at the tested viewport.",
+        "Catalog loads 50+ products and opens product details.",
+        "Guest basket add, increase, decrease, subtotal, and removal work.",
+        "Development OTP sign-in and the new customer's profile screen work; OTP is shown in the UI and no SMS is sent.",
+        "Order history opens and shows the empty state.",
+        "Checkout opens, but neither delivery nor pickup can be selected with current backend configuration.",
+        "Delivery pincode check and pickup-slot empty state both reproduce the fulfillment blocker.",
+        "Delivery-location dialog opens and rejects an empty address with a validation message.",
+        "Assistant sends a message to the backend and displays its current placeholder response.",
+        "Prescription-support and refill informational dialogs open.",
+        "Theme switches between light and dark."
+      ],
+      "not_verified": [
+        "Payment/provider flow was not reached because no order could be submitted. A real purchase is also gated on pharmacist review and confirmed pricing.",
+        "Sign-out, actual browser/device location permission, and native Android/iOS layouts were not tested.",
+        "A development test account was created and remains in the local database. No delivery address or order was saved."
+      ]
+    }
+  },
+  "guardrails": {
+    "done_means": [
+      "Run `cd backend && pytest` from the backend environment.",
+      "Run `cd carewell && npx tsc --noEmit`.",
+      "Verify behavior in the affected FastAPI lane and, for UI/API contract changes, verify the Expo client against a running backend.",
+      "Keep existing tests passing and add a regression test that fails when the change is absent."
+    ],
+    "never_merges": [
+      "Anything under `backend/app/payments.py`, webhook verification, or refund handling",
+      "Anything under `backend/app/auth.py`, OTP verification, role checks, or bearer sessions",
+      "Anything that changes order pricing, availability confirmation, or payment eligibility",
+      "Anything that changes PostgreSQL table shape or deletes or rewrites stored data",
+      "Anything that sends a real customer message or changes CORS, pharmacy permissions, or secret handling",
+      "Anything that changes catalog import semantics or presents reference data as verified inventory"
+    ]
+  }
+}

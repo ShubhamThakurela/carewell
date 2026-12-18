@@ -1,0 +1,14 @@
+
+{
+  "private": true,
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "dev": "concurrently -k -n api,app -c blue,magenta \"npm:dev:api\" \"npm:dev:app\"",
+    "dev:api": "node scripts/run-api.js",
+    "dev:app": "npm start --prefix carewell -- -c" 
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}
+
